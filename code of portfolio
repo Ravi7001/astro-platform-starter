@@ -1,0 +1,124 @@
+Create a clean, professional portfolio website with the EXACT same layout, section structure, spacing, and resume-style design as the reference portfolio shown.
+
+IMPORTANT CHANGES:
+- Name must be: RAVI VERMA
+- Do NOT show any profile image or photo section
+- Keep header text centered and clean
+- Portfolio is for a software engineer
+
+OVERALL DESIGN STYLE:
+- Corporate, resume-based portfolio design
+- light  top header banner with bold name
+-  dark background content area
+- Clean section dividers with horizontal lines
+- Left-aligned text
+- Simple sans-serif font
+- Minimal animations
+- Professional and recruiter-friendly
+
+HEADER SECTION:
+- Dark horizontal banner at top
+- Centered text:
+  RAVI VERMA (bold, uppercase)
+- Below header, show:
+  Mobile | Email | LinkedIn
+-  avatar shown anywhere
+
+TARGET ROLE LINE:
+Targeting entry-level Software Engineer roles, leveraging strong programming fundamentals, problem-solving skills, and a passion for building scalable software solutions.
+PROFILE SUMMARY SECTION:
+Title: PROFILE SUMMARY
+Motivated Software Engineer with a strong foundation in programming, data structures, and software development principles. Skilled in developing and testing applications using modern technologies. Eager to learn, contribute to real-world projects, and build scalable, efficient software solutions in a collaborative environment.
+
+TECHNICAL SKILLS SECTION:
+Title: TECHNICAL SKILLS
+Programming Languages: Java, Python, JavaScript
+Web Technologies: HTML5, CSS3, JavaScript
+Database: MySQL, SQL
+Tools & IDEs: VS Code, IntelliJ IDEA
+Core Concepts: OOPs, Data Structures, Algorithms (Basic), SDLC
+
+CORE COMPETENCIES SECTION:
+Title: CORE COMPETENCIES
+
+Problem Solving & Logical Thinking
+Object-Oriented Programming (OOP)
+Data Structures & Algorithms (Basic)
+Web Application Development
+Database Design & SQL Queries
+API Integration (REST APIs)
+Debugging & Troubleshooting
+Team Collaboration & Communication
+- Client Communication
+- Time Management
+
+PROJECTS  SECTION:
+Title: PROJECTS
+
+Project 1:
+Project: Food Order Management System
+
+Description:
+Developed a Food Order Management System to streamline online food ordering, order tracking, and customer management. The system enables users to browse menus, place orders, and track order status, while allowing admins to manage food items, orders, and customers efficiently.
+
+🔹 Key Points / Features
+
+>Designed a user-friendly interface for customers to browse food menus and place orders easily
+>Implemented secure user authentication and role-based access (Admin & User)
+>Enabled real-time order placement and order status tracking
+>Developed admin dashboard for managing food items, categories, prices, and availability
+>Integrated order history and customer details management
+>Implemented database operations for storing users, orders, and payment details
+>Ensured data validation and error handling for smooth user experience
+>Optimized system for fast performance and scalability
+
+- Technologies Used
+
+Frontend: HTML, CSS, JavaScript
+Database: MySQL
+Tools: Git, GitHub, VS Code
+
+project 2:
+project : park link
+Park Link Management System
+
+Description:
+Park Link is a web-based management system designed to connect users with nearby parks by providing park details, facilities, and booking information. The system simplifies park management by digitizing visitor records and administrative operations.
+
+🔹 Key Points / Features
+
+>Developed a web application to manage park information, visitor details, and bookings
+>Enabled users to view park details, facilities, timings, and entry fees
+>Implemented user registration and login functionality
+>Created admin module to add, update, and manage park records
+>Implemented booking and visitor data management system
+>Integrated database for storing user, park, and booking information securely
+>Applied input validation and error handling for reliable performance
+>Designed a user-friendly and responsive interface
+
+🔹 Technologies Used
+
+Frontend: HTML, CSS, JavaScript
+Backend: Java / Spring Boot
+Database: MySQL
+Tools: VS Code, Git, GitHub
+
+CONTACT SECTION:
+Title: CONTACT
+
+Show:
+- Email
+- Phone
+- LinkedIn
+- CTA Button: “Hire Me” or “Let’s Work Together”
+
+FOOTER:
+- Minimal footer
+- Copyright text with name Ravi Verma
+- Simple social icons
+
+FINAL INSTRUCTIONS:
+- Match the reference portfolio’s structure, spacing, and professionalism exactly
+- No photo/image section at the top
+- Keep the look like a polished resume converted into a website
+- Prioritize clarity, hierarchy, and clean layout
