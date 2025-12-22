@@ -1,0 +1,3080 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)https://18987e9f-f944-416a-97f5-a021ed314af6.canvases.tempo.build/?framework=VITE -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./client"></script>
+<script>(function () {
+  const sendErrorToParent = (err) => {
+    const serializedError = {
+      message: err.message,
+      filename: err.filename,
+      lineno: err.lineno,
+      colno: err.colno,
+      stack: err.error?.stack, // Optional chaining in case `error` is undefined
+    };
+
+    window.parent.postMessage(
+      {
+        type: "ERROR",
+        error: serializedError,
+      },
+      "*",
+    );
+  };
+
+  window.addEventListener("error", sendErrorToParent);
+  window.addEventListener("unhandledrejection", ({ reason }) =>
+    sendErrorToParent(reason),
+  );
+})();</script>
+    
+    <link rel="icon" type="image/svg+xml" href="https://18987e9f-f944-416a-97f5-a021ed314af6.canvases.tempo.build/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ravi Verma | Software Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./css2" rel="stylesheet">
+  <script src="./iife" async=""></script><style type="text/css" data-vite-dev-id="/canvas-data/annotated/src/index.css">/*
+! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+[type='button'],
+[type='reset'],
+[type='submit'] {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden] {
+  display: none;
+}
+    :root {
+      --background: 0 0% 100%;
+      --foreground: 222.2 84% 4.9%;
+
+      --card: 0 0% 100%;
+      --card-foreground: 222.2 84% 4.9%;
+
+      --popover: 0 0% 100%;
+      --popover-foreground: 222.2 84% 4.9%;
+
+      --primary: 222.2 47.4% 11.2%;
+      --primary-foreground: 210 40% 98%;
+
+      --secondary: 210 40% 96.1%;
+      --secondary-foreground: 222.2 47.4% 11.2%;
+
+      --muted: 210 40% 96.1%;
+      --muted-foreground: 215.4 16.3% 46.9%;
+
+      --accent: 210 40% 96.1%;
+      --accent-foreground: 222.2 47.4% 11.2%;
+
+      --destructive: 0 84.2% 60.2%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 214.3 31.8% 91.4%;
+      --input: 214.3 31.8% 91.4%;
+      --ring: 222.2 84% 4.9%;
+
+      --radius: 0.5rem;
+    }
+
+    .dark {
+      --background: 222.2 84% 4.9%;
+      --foreground: 210 40% 98%;
+
+      --card: 222.2 84% 4.9%;
+      --card-foreground: 210 40% 98%;
+
+      --popover: 222.2 84% 4.9%;
+      --popover-foreground: 210 40% 98%;
+
+      --primary: 210 40% 98%;
+      --primary-foreground: 222.2 47.4% 11.2%;
+
+      --secondary: 217.2 32.6% 17.5%;
+      --secondary-foreground: 210 40% 98%;
+
+      --muted: 217.2 32.6% 17.5%;
+      --muted-foreground: 215 20.2% 65.1%;
+
+      --accent: 217.2 32.6% 17.5%;
+      --accent-foreground: 210 40% 98%;
+
+      --destructive: 0 62.8% 30.6%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 217.2 32.6% 17.5%;
+      --input: 217.2 32.6% 17.5%;
+      --ring: 212.7 26.8% 83.9%;
+    }
+    * {
+  border-color: hsl(var(--border));
+}
+    body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+}
+  .container {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 2rem;
+  padding-left: 2rem;
+}
+  @media (min-width: 1400px) {
+
+  .container {
+    max-width: 1400px;
+  }
+}
+  .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+  .pointer-events-none {
+  pointer-events: none;
+}
+  .pointer-events-auto {
+  pointer-events: auto;
+}
+  .visible {
+  visibility: visible;
+}
+  .invisible {
+  visibility: hidden;
+}
+  .static {
+  position: static;
+}
+  .fixed {
+  position: fixed;
+}
+  .absolute {
+  position: absolute;
+}
+  .relative {
+  position: relative;
+}
+  .inset-0 {
+  inset: 0px;
+}
+  .inset-x-0 {
+  left: 0px;
+  right: 0px;
+}
+  .inset-y-0 {
+  top: 0px;
+  bottom: 0px;
+}
+  .-bottom-12 {
+  bottom: -3rem;
+}
+  .-left-12 {
+  left: -3rem;
+}
+  .-right-12 {
+  right: -3rem;
+}
+  .-top-12 {
+  top: -3rem;
+}
+  .bottom-0 {
+  bottom: 0px;
+}
+  .left-0 {
+  left: 0px;
+}
+  .left-1 {
+  left: 0.25rem;
+}
+  .left-1\/2 {
+  left: 50%;
+}
+  .left-2 {
+  left: 0.5rem;
+}
+  .left-\[50\%\] {
+  left: 50%;
+}
+  .right-0 {
+  right: 0px;
+}
+  .right-1 {
+  right: 0.25rem;
+}
+  .right-2 {
+  right: 0.5rem;
+}
+  .right-4 {
+  right: 1rem;
+}
+  .top-0 {
+  top: 0px;
+}
+  .top-1 {
+  top: 0.25rem;
+}
+  .top-1\/2 {
+  top: 50%;
+}
+  .top-4 {
+  top: 1rem;
+}
+  .top-\[1px\] {
+  top: 1px;
+}
+  .top-\[50\%\] {
+  top: 50%;
+}
+  .top-\[60\%\] {
+  top: 60%;
+}
+  .top-full {
+  top: 100%;
+}
+  .z-10 {
+  z-index: 10;
+}
+  .z-50 {
+  z-index: 50;
+}
+  .z-\[100\] {
+  z-index: 100;
+}
+  .z-\[1\] {
+  z-index: 1;
+}
+  .col-span-2 {
+  grid-column: span 2 / span 2;
+}
+  .col-span-3 {
+  grid-column: span 3 / span 3;
+}
+  .row-span-3 {
+  grid-row: span 3 / span 3;
+}
+  .-mx-1 {
+  margin-left: -0.25rem;
+  margin-right: -0.25rem;
+}
+  .mx-12 {
+  margin-left: 3rem;
+  margin-right: 3rem;
+}
+  .mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+  .my-1 {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+  .my-2 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+  .my-4 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+  .-ml-4 {
+  margin-left: -1rem;
+}
+  .-mt-4 {
+  margin-top: -1rem;
+}
+  .mb-1 {
+  margin-bottom: 0.25rem;
+}
+  .mb-2 {
+  margin-bottom: 0.5rem;
+}
+  .mb-4 {
+  margin-bottom: 1rem;
+}
+  .ml-1 {
+  margin-left: 0.25rem;
+}
+  .ml-auto {
+  margin-left: auto;
+}
+  .mr-2 {
+  margin-right: 0.5rem;
+}
+  .mt-1 {
+  margin-top: 0.25rem;
+}
+  .mt-1\.5 {
+  margin-top: 0.375rem;
+}
+  .mt-2 {
+  margin-top: 0.5rem;
+}
+  .mt-24 {
+  margin-top: 6rem;
+}
+  .mt-4 {
+  margin-top: 1rem;
+}
+  .mt-auto {
+  margin-top: auto;
+}
+  .mb-12 {
+  margin-bottom: 3rem;
+}
+  .mb-6 {
+  margin-bottom: 1.5rem;
+}
+  .mb-8 {
+  margin-bottom: 2rem;
+}
+  .mt-0 {
+  margin-top: 0px;
+}
+  .mt-0\.5 {
+  margin-top: 0.125rem;
+}
+  .mt-8 {
+  margin-top: 2rem;
+}
+  .line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+  .block {
+  display: block;
+}
+  .flex {
+  display: flex;
+}
+  .inline-flex {
+  display: inline-flex;
+}
+  .table {
+  display: table;
+}
+  .grid {
+  display: grid;
+}
+  .contents {
+  display: contents;
+}
+  .hidden {
+  display: none;
+}
+  .aspect-square {
+  aspect-ratio: 1 / 1;
+}
+  .h-1 {
+  height: 0.25rem;
+}
+  .h-1\.5 {
+  height: 0.375rem;
+}
+  .h-10 {
+  height: 2.5rem;
+}
+  .h-12 {
+  height: 3rem;
+}
+  .h-2 {
+  height: 0.5rem;
+}
+  .h-2\.5 {
+  height: 0.625rem;
+}
+  .h-3 {
+  height: 0.75rem;
+}
+  .h-3\.5 {
+  height: 0.875rem;
+}
+  .h-4 {
+  height: 1rem;
+}
+  .h-5 {
+  height: 1.25rem;
+}
+  .h-6 {
+  height: 1.5rem;
+}
+  .h-7 {
+  height: 1.75rem;
+}
+  .h-72 {
+  height: 18rem;
+}
+  .h-8 {
+  height: 2rem;
+}
+  .h-9 {
+  height: 2.25rem;
+}
+  .h-\[150px\] {
+  height: 150px;
+}
+  .h-\[1px\] {
+  height: 1px;
+}
+  .h-\[200px\] {
+  height: 200px;
+}
+  .h-\[var\(--radix-navigation-menu-viewport-height\)\] {
+  height: var(--radix-navigation-menu-viewport-height);
+}
+  .h-\[var\(--radix-select-trigger-height\)\] {
+  height: var(--radix-select-trigger-height);
+}
+  .h-auto {
+  height: auto;
+}
+  .h-full {
+  height: 100%;
+}
+  .h-px {
+  height: 1px;
+}
+  .h-screen {
+  height: 100vh;
+}
+  .h-0 {
+  height: 0px;
+}
+  .h-0\.5 {
+  height: 0.125rem;
+}
+  .max-h-96 {
+  max-height: 24rem;
+}
+  .max-h-\[300px\] {
+  max-height: 300px;
+}
+  .max-h-screen {
+  max-height: 100vh;
+}
+  .min-h-\[60px\] {
+  min-height: 60px;
+}
+  .min-h-screen {
+  min-height: 100vh;
+}
+  .w-10 {
+  width: 2.5rem;
+}
+  .w-12 {
+  width: 3rem;
+}
+  .w-2 {
+  width: 0.5rem;
+}
+  .w-2\.5 {
+  width: 0.625rem;
+}
+  .w-3 {
+  width: 0.75rem;
+}
+  .w-3\.5 {
+  width: 0.875rem;
+}
+  .w-3\/4 {
+  width: 75%;
+}
+  .w-4 {
+  width: 1rem;
+}
+  .w-48 {
+  width: 12rem;
+}
+  .w-56 {
+  width: 14rem;
+}
+  .w-6 {
+  width: 1.5rem;
+}
+  .w-64 {
+  width: 16rem;
+}
+  .w-7 {
+  width: 1.75rem;
+}
+  .w-72 {
+  width: 18rem;
+}
+  .w-8 {
+  width: 2rem;
+}
+  .w-80 {
+  width: 20rem;
+}
+  .w-9 {
+  width: 2.25rem;
+}
+  .w-\[100px\] {
+  width: 100px;
+}
+  .w-\[180px\] {
+  width: 180px;
+}
+  .w-\[1px\] {
+  width: 1px;
+}
+  .w-\[200px\] {
+  width: 200px;
+}
+  .w-\[240px\] {
+  width: 240px;
+}
+  .w-\[250px\] {
+  width: 250px;
+}
+  .w-\[300px\] {
+  width: 300px;
+}
+  .w-\[350px\] {
+  width: 350px;
+}
+  .w-\[380px\] {
+  width: 380px;
+}
+  .w-\[400px\] {
+  width: 400px;
+}
+  .w-auto {
+  width: auto;
+}
+  .w-full {
+  width: 100%;
+}
+  .w-max {
+  width: -moz-max-content;
+  width: max-content;
+}
+  .w-px {
+  width: 1px;
+}
+  .w-screen {
+  width: 100vw;
+}
+  .w-5 {
+  width: 1.25rem;
+}
+  .min-w-0 {
+  min-width: 0px;
+}
+  .min-w-\[12rem\] {
+  min-width: 12rem;
+}
+  .min-w-\[8rem\] {
+  min-width: 8rem;
+}
+  .min-w-\[var\(--radix-select-trigger-width\)\] {
+  min-width: var(--radix-select-trigger-width);
+}
+  .max-w-lg {
+  max-width: 32rem;
+}
+  .max-w-max {
+  max-width: -moz-max-content;
+  max-width: max-content;
+}
+  .max-w-md {
+  max-width: 28rem;
+}
+  .max-w-sm {
+  max-width: 24rem;
+}
+  .max-w-xs {
+  max-width: 20rem;
+}
+  .max-w-\[900px\] {
+  max-width: 900px;
+}
+  .flex-1 {
+  flex: 1 1 0%;
+}
+  .shrink-0 {
+  flex-shrink: 0;
+}
+  .grow {
+  flex-grow: 1;
+}
+  .grow-0 {
+  flex-grow: 0;
+}
+  .basis-1\/3 {
+  flex-basis: 33.333333%;
+}
+  .basis-full {
+  flex-basis: 100%;
+}
+  .caption-bottom {
+  caption-side: bottom;
+}
+  .border-collapse {
+  border-collapse: collapse;
+}
+  .-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .-translate-y-1\/2 {
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .translate-x-\[-50\%\] {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .translate-y-1 {
+  --tw-translate-y: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .translate-y-\[-50\%\] {
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .rotate-45 {
+  --tw-rotate: 45deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .rotate-90 {
+  --tw-rotate: 90deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  .transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+  @keyframes pulse {
+
+  50% {
+    opacity: .5;
+  }
+}
+  .animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+  @keyframes spin {
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+  .animate-spin {
+  animation: spin 1s linear infinite;
+}
+  .cursor-default {
+  cursor: default;
+}
+  .cursor-pointer {
+  cursor: pointer;
+}
+  .touch-none {
+  touch-action: none;
+}
+  .select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+  .list-none {
+  list-style-type: none;
+}
+  .grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+  .grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+  .grid-cols-\[25px_1fr\] {
+  grid-template-columns: 25px 1fr;
+}
+  .grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+  .flex-row {
+  flex-direction: row;
+}
+  .flex-col {
+  flex-direction: column;
+}
+  .flex-col-reverse {
+  flex-direction: column-reverse;
+}
+  .flex-wrap {
+  flex-wrap: wrap;
+}
+  .items-start {
+  align-items: flex-start;
+}
+  .items-end {
+  align-items: flex-end;
+}
+  .items-center {
+  align-items: center;
+}
+  .justify-start {
+  justify-content: flex-start;
+}
+  .justify-end {
+  justify-content: flex-end;
+}
+  .justify-center {
+  justify-content: center;
+}
+  .justify-between {
+  justify-content: space-between;
+}
+  .gap-1 {
+  gap: 0.25rem;
+}
+  .gap-1\.5 {
+  gap: 0.375rem;
+}
+  .gap-2 {
+  gap: 0.5rem;
+}
+  .gap-3 {
+  gap: 0.75rem;
+}
+  .gap-4 {
+  gap: 1rem;
+}
+  .gap-x-8 {
+  -moz-column-gap: 2rem;
+       column-gap: 2rem;
+}
+  .gap-y-3 {
+  row-gap: 0.75rem;
+}
+  .space-x-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.25rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.25rem * calc(1 - var(--tw-space-x-reverse)));
+}
+  .space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+}
+  .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(1rem * var(--tw-space-x-reverse));
+  margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+}
+  .space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+  .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}
+  .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+  .space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+  .overflow-auto {
+  overflow: auto;
+}
+  .overflow-hidden {
+  overflow: hidden;
+}
+  .overflow-y-auto {
+  overflow-y: auto;
+}
+  .overflow-x-hidden {
+  overflow-x: hidden;
+}
+  .whitespace-nowrap {
+  white-space: nowrap;
+}
+  .rounded-\[inherit\] {
+  border-radius: inherit;
+}
+  .rounded-full {
+  border-radius: 9999px;
+}
+  .rounded-lg {
+  border-radius: var(--radius);
+}
+  .rounded-md {
+  border-radius: calc(var(--radius) - 2px);
+}
+  .rounded-sm {
+  border-radius: calc(var(--radius) - 4px);
+}
+  .rounded-xl {
+  border-radius: 0.75rem;
+}
+  .rounded {
+  border-radius: 0.25rem;
+}
+  .rounded-t-\[10px\] {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+  .rounded-tl-sm {
+  border-top-left-radius: calc(var(--radius) - 4px);
+}
+  .border {
+  border-width: 1px;
+}
+  .border-2 {
+  border-width: 2px;
+}
+  .border-b {
+  border-bottom-width: 1px;
+}
+  .border-l {
+  border-left-width: 1px;
+}
+  .border-r {
+  border-right-width: 1px;
+}
+  .border-t {
+  border-top-width: 1px;
+}
+  .border-dashed {
+  border-style: dashed;
+}
+  .border-destructive {
+  border-color: hsl(var(--destructive));
+}
+  .border-destructive\/50 {
+  border-color: hsl(var(--destructive) / 0.5);
+}
+  .border-input {
+  border-color: hsl(var(--input));
+}
+  .border-primary {
+  border-color: hsl(var(--primary));
+}
+  .border-primary\/50 {
+  border-color: hsl(var(--primary) / 0.5);
+}
+  .border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity));
+}
+  .border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity));
+}
+  .border-transparent {
+  border-color: transparent;
+}
+  .border-gray-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(243 244 246 / var(--tw-border-opacity));
+}
+  .border-gray-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(229 231 235 / var(--tw-border-opacity));
+}
+  .border-l-transparent {
+  border-left-color: transparent;
+}
+  .border-t-transparent {
+  border-top-color: transparent;
+}
+  .bg-accent {
+  background-color: hsl(var(--accent));
+}
+  .bg-background {
+  background-color: hsl(var(--background));
+}
+  .bg-black\/80 {
+  background-color: rgb(0 0 0 / 0.8);
+}
+  .bg-border {
+  background-color: hsl(var(--border));
+}
+  .bg-card {
+  background-color: hsl(var(--card));
+}
+  .bg-destructive {
+  background-color: hsl(var(--destructive));
+}
+  .bg-muted {
+  background-color: hsl(var(--muted));
+}
+  .bg-muted\/50 {
+  background-color: hsl(var(--muted) / 0.5);
+}
+  .bg-popover {
+  background-color: hsl(var(--popover));
+}
+  .bg-primary {
+  background-color: hsl(var(--primary));
+}
+  .bg-primary\/10 {
+  background-color: hsl(var(--primary) / 0.1);
+}
+  .bg-primary\/20 {
+  background-color: hsl(var(--primary) / 0.2);
+}
+  .bg-secondary {
+  background-color: hsl(var(--secondary));
+}
+  .bg-sky-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 165 233 / var(--tw-bg-opacity));
+}
+  .bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity));
+}
+  .bg-transparent {
+  background-color: transparent;
+}
+  .bg-gray-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity));
+}
+  .bg-portfolio-accent {
+  --tw-bg-opacity: 1;
+  background-color: rgb(52 152 219 / var(--tw-bg-opacity));
+}
+  .bg-portfolio-bg {
+  --tw-bg-opacity: 1;
+  background-color: rgb(250 250 250 / var(--tw-bg-opacity));
+}
+  .bg-portfolio-dark {
+  --tw-bg-opacity: 1;
+  background-color: rgb(44 62 80 / var(--tw-bg-opacity));
+}
+  .bg-portfolio-dark-light {
+  --tw-bg-opacity: 1;
+  background-color: rgb(52 73 94 / var(--tw-bg-opacity));
+}
+  .bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+  .bg-gradient-to-b {
+  background-image: linear-gradient(to bottom, var(--tw-gradient-stops));
+}
+  .bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+  .from-muted\/50 {
+  --tw-gradient-from: hsl(var(--muted) / 0.5) var(--tw-gradient-from-position);
+  --tw-gradient-to: hsl(var(--muted) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+  .from-portfolio-dark {
+  --tw-gradient-from: #2C3E50 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(44 62 80 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+  .to-muted {
+  --tw-gradient-to: hsl(var(--muted)) var(--tw-gradient-to-position);
+}
+  .to-portfolio-dark-light {
+  --tw-gradient-to: #34495E var(--tw-gradient-to-position);
+}
+  .fill-current {
+  fill: currentColor;
+}
+  .fill-primary {
+  fill: hsl(var(--primary));
+}
+  .object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+  .p-0 {
+  padding: 0px;
+}
+  .p-1 {
+  padding: 0.25rem;
+}
+  .p-2 {
+  padding: 0.5rem;
+}
+  .p-3 {
+  padding: 0.75rem;
+}
+  .p-4 {
+  padding: 1rem;
+}
+  .p-6 {
+  padding: 1.5rem;
+}
+  .p-\[1px\] {
+  padding: 1px;
+}
+  .px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+  .px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+  .px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+  .px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+  .px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+  .py-0 {
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+  .py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+  .py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+  .py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+  .py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+  .py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+  .py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+  .py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+  .px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+  .py-10 {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+  .pb-4 {
+  padding-bottom: 1rem;
+}
+  .pl-2 {
+  padding-left: 0.5rem;
+}
+  .pl-2\.5 {
+  padding-left: 0.625rem;
+}
+  .pl-4 {
+  padding-left: 1rem;
+}
+  .pl-8 {
+  padding-left: 2rem;
+}
+  .pr-2 {
+  padding-right: 0.5rem;
+}
+  .pr-2\.5 {
+  padding-right: 0.625rem;
+}
+  .pr-6 {
+  padding-right: 1.5rem;
+}
+  .pr-8 {
+  padding-right: 2rem;
+}
+  .pt-0 {
+  padding-top: 0px;
+}
+  .pt-1 {
+  padding-top: 0.25rem;
+}
+  .pt-2 {
+  padding-top: 0.5rem;
+}
+  .pt-4 {
+  padding-top: 1rem;
+}
+  .text-left {
+  text-align: left;
+}
+  .text-center {
+  text-align: center;
+}
+  .text-right {
+  text-align: right;
+}
+  .align-middle {
+  vertical-align: middle;
+}
+  .font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+  .font-inter {
+  font-family: Inter, system-ui, sans-serif;
+}
+  .font-outfit {
+  font-family: Outfit, sans-serif;
+}
+  .text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+  .text-\[0\.8rem\] {
+  font-size: 0.8rem;
+}
+  .text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+  .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+  .text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+  .text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+  .text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+  .font-medium {
+  font-weight: 500;
+}
+  .font-normal {
+  font-weight: 400;
+}
+  .font-semibold {
+  font-weight: 600;
+}
+  .font-bold {
+  font-weight: 700;
+}
+  .font-extrabold {
+  font-weight: 800;
+}
+  .uppercase {
+  text-transform: uppercase;
+}
+  .italic {
+  font-style: italic;
+}
+  .leading-none {
+  line-height: 1;
+}
+  .leading-snug {
+  line-height: 1.375;
+}
+  .leading-tight {
+  line-height: 1.25;
+}
+  .leading-relaxed {
+  line-height: 1.625;
+}
+  .tracking-tight {
+  letter-spacing: -0.025em;
+}
+  .tracking-widest {
+  letter-spacing: 0.1em;
+}
+  .tracking-\[0\.1em\] {
+  letter-spacing: 0.1em;
+}
+  .tracking-wide {
+  letter-spacing: 0.025em;
+}
+  .text-accent-foreground {
+  color: hsl(var(--accent-foreground));
+}
+  .text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+  .text-current {
+  color: currentColor;
+}
+  .text-destructive {
+  color: hsl(var(--destructive));
+}
+  .text-destructive-foreground {
+  color: hsl(var(--destructive-foreground));
+}
+  .text-foreground {
+  color: hsl(var(--foreground));
+}
+  .text-foreground\/50 {
+  color: hsl(var(--foreground) / 0.5);
+}
+  .text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+  .text-popover-foreground {
+  color: hsl(var(--popover-foreground));
+}
+  .text-primary {
+  color: hsl(var(--primary));
+}
+  .text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+  .text-secondary-foreground {
+  color: hsl(var(--secondary-foreground));
+}
+  .text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity));
+}
+  .text-gray-300 {
+  --tw-text-opacity: 1;
+  color: rgb(209 213 219 / var(--tw-text-opacity));
+}
+  .text-gray-400 {
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity));
+}
+  .text-green-500 {
+  --tw-text-opacity: 1;
+  color: rgb(34 197 94 / var(--tw-text-opacity));
+}
+  .text-portfolio-accent {
+  --tw-text-opacity: 1;
+  color: rgb(52 152 219 / var(--tw-text-opacity));
+}
+  .text-portfolio-dark {
+  --tw-text-opacity: 1;
+  color: rgb(44 62 80 / var(--tw-text-opacity));
+}
+  .text-portfolio-muted {
+  --tw-text-opacity: 1;
+  color: rgb(127 140 141 / var(--tw-text-opacity));
+}
+  .text-portfolio-text {
+  --tw-text-opacity: 1;
+  color: rgb(44 62 80 / var(--tw-text-opacity));
+}
+  .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity));
+}
+  .no-underline {
+  text-decoration-line: none;
+}
+  .underline-offset-4 {
+  text-underline-offset: 4px;
+}
+  .opacity-0 {
+  opacity: 0;
+}
+  .opacity-50 {
+  opacity: 0.5;
+}
+  .opacity-60 {
+  opacity: 0.6;
+}
+  .opacity-70 {
+  opacity: 0.7;
+}
+  .opacity-90 {
+  opacity: 0.9;
+}
+  .shadow {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+  .shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+  .shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+  .shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+  .outline-none {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+  .outline {
+  outline-style: solid;
+}
+  .ring-0 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+  .ring-offset-background {
+  --tw-ring-offset-color: hsl(var(--background));
+}
+  .filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+  .transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .transition-shadow {
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+  .duration-200 {
+  transition-duration: 200ms;
+}
+  .duration-300 {
+  transition-duration: 300ms;
+}
+  .ease-in-out {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+  @keyframes enter {
+
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));
+  }
+}
+  @keyframes exit {
+
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0));
+  }
+}
+  .animate-in {
+  animation-name: enter;
+  animation-duration: 150ms;
+  --tw-enter-opacity: initial;
+  --tw-enter-scale: initial;
+  --tw-enter-rotate: initial;
+  --tw-enter-translate-x: initial;
+  --tw-enter-translate-y: initial;
+}
+  .fade-in-0 {
+  --tw-enter-opacity: 0;
+}
+  .zoom-in-95 {
+  --tw-enter-scale: .95;
+}
+  .duration-200 {
+  animation-duration: 200ms;
+}
+  .duration-300 {
+  animation-duration: 300ms;
+}
+  .ease-in-out {
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+  .file\:border-0::file-selector-button {
+  border-width: 0px;
+}
+
+  .file\:bg-transparent::file-selector-button {
+  background-color: transparent;
+}
+
+  .file\:text-sm::file-selector-button {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+  .file\:font-medium::file-selector-button {
+  font-weight: 500;
+}
+
+  .placeholder\:text-muted-foreground::-moz-placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+  .placeholder\:text-muted-foreground::placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+  .after\:absolute::after {
+  content: var(--tw-content);
+  position: absolute;
+}
+
+  .after\:inset-y-0::after {
+  content: var(--tw-content);
+  top: 0px;
+  bottom: 0px;
+}
+
+  .after\:left-1\/2::after {
+  content: var(--tw-content);
+  left: 50%;
+}
+
+  .after\:w-1::after {
+  content: var(--tw-content);
+  width: 0.25rem;
+}
+
+  .after\:-translate-x-1\/2::after {
+  content: var(--tw-content);
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .last\:mb-0:last-child {
+  margin-bottom: 0px;
+}
+
+  .last\:pb-0:last-child {
+  padding-bottom: 0px;
+}
+
+  .focus-within\:relative:focus-within {
+  position: relative;
+}
+
+  .focus-within\:z-20:focus-within {
+  z-index: 20;
+}
+
+  .hover\:scale-\[1\.02\]:hover {
+  --tw-scale-x: 1.02;
+  --tw-scale-y: 1.02;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .hover\:bg-accent:hover {
+  background-color: hsl(var(--accent));
+}
+
+  .hover\:bg-destructive\/80:hover {
+  background-color: hsl(var(--destructive) / 0.8);
+}
+
+  .hover\:bg-destructive\/90:hover {
+  background-color: hsl(var(--destructive) / 0.9);
+}
+
+  .hover\:bg-muted:hover {
+  background-color: hsl(var(--muted));
+}
+
+  .hover\:bg-muted\/50:hover {
+  background-color: hsl(var(--muted) / 0.5);
+}
+
+  .hover\:bg-primary:hover {
+  background-color: hsl(var(--primary));
+}
+
+  .hover\:bg-primary\/80:hover {
+  background-color: hsl(var(--primary) / 0.8);
+}
+
+  .hover\:bg-primary\/90:hover {
+  background-color: hsl(var(--primary) / 0.9);
+}
+
+  .hover\:bg-secondary:hover {
+  background-color: hsl(var(--secondary));
+}
+
+  .hover\:bg-secondary\/80:hover {
+  background-color: hsl(var(--secondary) / 0.8);
+}
+
+  .hover\:bg-gray-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(243 244 246 / var(--tw-bg-opacity));
+}
+
+  .hover\:bg-portfolio-accent\/90:hover {
+  background-color: rgb(52 152 219 / 0.9);
+}
+
+  .hover\:text-accent-foreground:hover {
+  color: hsl(var(--accent-foreground));
+}
+
+  .hover\:text-foreground:hover {
+  color: hsl(var(--foreground));
+}
+
+  .hover\:text-muted-foreground:hover {
+  color: hsl(var(--muted-foreground));
+}
+
+  .hover\:text-primary-foreground:hover {
+  color: hsl(var(--primary-foreground));
+}
+
+  .hover\:text-portfolio-accent:hover {
+  --tw-text-opacity: 1;
+  color: rgb(52 152 219 / var(--tw-text-opacity));
+}
+
+  .hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity));
+}
+
+  .hover\:underline:hover {
+  text-decoration-line: underline;
+}
+
+  .hover\:opacity-100:hover {
+  opacity: 1;
+}
+
+  .hover\:shadow-lg:hover {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+  .hover\:shadow-md:hover {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+  .focus\:bg-accent:focus {
+  background-color: hsl(var(--accent));
+}
+
+  .focus\:bg-primary:focus {
+  background-color: hsl(var(--primary));
+}
+
+  .focus\:text-accent-foreground:focus {
+  color: hsl(var(--accent-foreground));
+}
+
+  .focus\:text-primary-foreground:focus {
+  color: hsl(var(--primary-foreground));
+}
+
+  .focus\:opacity-100:focus {
+  opacity: 1;
+}
+
+  .focus\:shadow-md:focus {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+  .focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+  .focus\:ring-1:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+  .focus\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+  .focus\:ring-ring:focus {
+  --tw-ring-color: hsl(var(--ring));
+}
+
+  .focus\:ring-offset-2:focus {
+  --tw-ring-offset-width: 2px;
+}
+
+  .focus-visible\:outline-none:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+  .focus-visible\:ring-1:focus-visible {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+  .focus-visible\:ring-2:focus-visible {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+  .focus-visible\:ring-ring:focus-visible {
+  --tw-ring-color: hsl(var(--ring));
+}
+
+  .focus-visible\:ring-offset-1:focus-visible {
+  --tw-ring-offset-width: 1px;
+}
+
+  .focus-visible\:ring-offset-2:focus-visible {
+  --tw-ring-offset-width: 2px;
+}
+
+  .focus-visible\:ring-offset-background:focus-visible {
+  --tw-ring-offset-color: hsl(var(--background));
+}
+
+  .disabled\:pointer-events-none:disabled {
+  pointer-events: none;
+}
+
+  .disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}
+
+  .disabled\:opacity-50:disabled {
+  opacity: 0.5;
+}
+
+  .group:hover .group-hover\:opacity-100 {
+  opacity: 1;
+}
+
+  .group.destructive .group-\[\.destructive\]\:border-muted\/40 {
+  border-color: hsl(var(--muted) / 0.4);
+}
+
+  .group.destructive .group-\[\.destructive\]\:text-red-300 {
+  --tw-text-opacity: 1;
+  color: rgb(252 165 165 / var(--tw-text-opacity));
+}
+
+  .group.destructive .group-\[\.destructive\]\:hover\:border-destructive\/30:hover {
+  border-color: hsl(var(--destructive) / 0.3);
+}
+
+  .group.destructive .group-\[\.destructive\]\:hover\:bg-destructive:hover {
+  background-color: hsl(var(--destructive));
+}
+
+  .group.destructive .group-\[\.destructive\]\:hover\:text-destructive-foreground:hover {
+  color: hsl(var(--destructive-foreground));
+}
+
+  .group.destructive .group-\[\.destructive\]\:hover\:text-red-50:hover {
+  --tw-text-opacity: 1;
+  color: rgb(254 242 242 / var(--tw-text-opacity));
+}
+
+  .group.destructive .group-\[\.destructive\]\:focus\:ring-destructive:focus {
+  --tw-ring-color: hsl(var(--destructive));
+}
+
+  .group.destructive .group-\[\.destructive\]\:focus\:ring-red-400:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(248 113 113 / var(--tw-ring-opacity));
+}
+
+  .group.destructive .group-\[\.destructive\]\:focus\:ring-offset-red-600:focus {
+  --tw-ring-offset-color: #dc2626;
+}
+
+  .peer:disabled ~ .peer-disabled\:cursor-not-allowed {
+  cursor: not-allowed;
+}
+
+  .peer:disabled ~ .peer-disabled\:opacity-70 {
+  opacity: 0.7;
+}
+
+  .aria-selected\:bg-accent[aria-selected="true"] {
+  background-color: hsl(var(--accent));
+}
+
+  .aria-selected\:bg-accent\/50[aria-selected="true"] {
+  background-color: hsl(var(--accent) / 0.5);
+}
+
+  .aria-selected\:text-accent-foreground[aria-selected="true"] {
+  color: hsl(var(--accent-foreground));
+}
+
+  .aria-selected\:text-muted-foreground[aria-selected="true"] {
+  color: hsl(var(--muted-foreground));
+}
+
+  .aria-selected\:opacity-100[aria-selected="true"] {
+  opacity: 1;
+}
+
+  .aria-selected\:opacity-30[aria-selected="true"] {
+  opacity: 0.3;
+}
+
+  .data-\[disabled\=true\]\:pointer-events-none[data-disabled=true] {
+  pointer-events: none;
+}
+
+  .data-\[disabled\]\:pointer-events-none[data-disabled] {
+  pointer-events: none;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:h-px[data-panel-group-direction=vertical] {
+  height: 1px;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:w-full[data-panel-group-direction=vertical] {
+  width: 100%;
+}
+
+  .data-\[side\=bottom\]\:translate-y-1[data-side=bottom] {
+  --tw-translate-y: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[side\=left\]\:-translate-x-1[data-side=left] {
+  --tw-translate-x: -0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[side\=right\]\:translate-x-1[data-side=right] {
+  --tw-translate-x: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[side\=top\]\:-translate-y-1[data-side=top] {
+  --tw-translate-y: -0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[state\=checked\]\:translate-x-4[data-state=checked] {
+  --tw-translate-x: 1rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[state\=unchecked\]\:translate-x-0[data-state=unchecked] {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[swipe\=cancel\]\:translate-x-0[data-swipe=cancel] {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[swipe\=end\]\:translate-x-\[var\(--radix-toast-swipe-end-x\)\][data-swipe=end] {
+  --tw-translate-x: var(--radix-toast-swipe-end-x);
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[swipe\=move\]\:translate-x-\[var\(--radix-toast-swipe-move-x\)\][data-swipe=move] {
+  --tw-translate-x: var(--radix-toast-swipe-move-x);
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  @keyframes accordion-up {
+
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+
+  to {
+    height: 0;
+  }
+}
+
+  .data-\[state\=closed\]\:animate-accordion-up[data-state=closed] {
+  animation: accordion-up 0.2s ease-out;
+}
+
+  @keyframes accordion-down {
+
+  from {
+    height: 0;
+  }
+
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+  .data-\[state\=open\]\:animate-accordion-down[data-state=open] {
+  animation: accordion-down 0.2s ease-out;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:flex-col[data-panel-group-direction=vertical] {
+  flex-direction: column;
+}
+
+  .data-\[active\]\:bg-accent\/50[data-active] {
+  background-color: hsl(var(--accent) / 0.5);
+}
+
+  .data-\[selected\=true\]\:bg-accent[data-selected=true] {
+  background-color: hsl(var(--accent));
+}
+
+  .data-\[state\=active\]\:bg-background[data-state=active] {
+  background-color: hsl(var(--background));
+}
+
+  .data-\[state\=checked\]\:bg-primary[data-state=checked] {
+  background-color: hsl(var(--primary));
+}
+
+  .data-\[state\=on\]\:bg-accent[data-state=on] {
+  background-color: hsl(var(--accent));
+}
+
+  .data-\[state\=open\]\:bg-accent[data-state=open] {
+  background-color: hsl(var(--accent));
+}
+
+  .data-\[state\=open\]\:bg-accent\/50[data-state=open] {
+  background-color: hsl(var(--accent) / 0.5);
+}
+
+  .data-\[state\=open\]\:bg-secondary[data-state=open] {
+  background-color: hsl(var(--secondary));
+}
+
+  .data-\[state\=selected\]\:bg-muted[data-state=selected] {
+  background-color: hsl(var(--muted));
+}
+
+  .data-\[state\=unchecked\]\:bg-input[data-state=unchecked] {
+  background-color: hsl(var(--input));
+}
+
+  .data-\[selected\=true\]\:text-accent-foreground[data-selected=true] {
+  color: hsl(var(--accent-foreground));
+}
+
+  .data-\[state\=active\]\:text-foreground[data-state=active] {
+  color: hsl(var(--foreground));
+}
+
+  .data-\[state\=checked\]\:text-primary-foreground[data-state=checked] {
+  color: hsl(var(--primary-foreground));
+}
+
+  .data-\[state\=on\]\:text-accent-foreground[data-state=on] {
+  color: hsl(var(--accent-foreground));
+}
+
+  .data-\[state\=open\]\:text-accent-foreground[data-state=open] {
+  color: hsl(var(--accent-foreground));
+}
+
+  .data-\[state\=open\]\:text-muted-foreground[data-state=open] {
+  color: hsl(var(--muted-foreground));
+}
+
+  .data-\[disabled\=true\]\:opacity-50[data-disabled=true] {
+  opacity: 0.5;
+}
+
+  .data-\[disabled\]\:opacity-50[data-disabled] {
+  opacity: 0.5;
+}
+
+  .data-\[state\=active\]\:shadow[data-state=active] {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+  .data-\[swipe\=move\]\:transition-none[data-swipe=move] {
+  transition-property: none;
+}
+
+  .data-\[state\=closed\]\:duration-300[data-state=closed] {
+  transition-duration: 300ms;
+}
+
+  .data-\[state\=open\]\:duration-500[data-state=open] {
+  transition-duration: 500ms;
+}
+
+  .data-\[motion\^\=from-\]\:animate-in[data-motion^=from-] {
+  animation-name: enter;
+  animation-duration: 150ms;
+  --tw-enter-opacity: initial;
+  --tw-enter-scale: initial;
+  --tw-enter-rotate: initial;
+  --tw-enter-translate-x: initial;
+  --tw-enter-translate-y: initial;
+}
+
+  .data-\[state\=open\]\:animate-in[data-state=open] {
+  animation-name: enter;
+  animation-duration: 150ms;
+  --tw-enter-opacity: initial;
+  --tw-enter-scale: initial;
+  --tw-enter-rotate: initial;
+  --tw-enter-translate-x: initial;
+  --tw-enter-translate-y: initial;
+}
+
+  .data-\[state\=visible\]\:animate-in[data-state=visible] {
+  animation-name: enter;
+  animation-duration: 150ms;
+  --tw-enter-opacity: initial;
+  --tw-enter-scale: initial;
+  --tw-enter-rotate: initial;
+  --tw-enter-translate-x: initial;
+  --tw-enter-translate-y: initial;
+}
+
+  .data-\[motion\^\=to-\]\:animate-out[data-motion^=to-] {
+  animation-name: exit;
+  animation-duration: 150ms;
+  --tw-exit-opacity: initial;
+  --tw-exit-scale: initial;
+  --tw-exit-rotate: initial;
+  --tw-exit-translate-x: initial;
+  --tw-exit-translate-y: initial;
+}
+
+  .data-\[state\=closed\]\:animate-out[data-state=closed] {
+  animation-name: exit;
+  animation-duration: 150ms;
+  --tw-exit-opacity: initial;
+  --tw-exit-scale: initial;
+  --tw-exit-rotate: initial;
+  --tw-exit-translate-x: initial;
+  --tw-exit-translate-y: initial;
+}
+
+  .data-\[state\=hidden\]\:animate-out[data-state=hidden] {
+  animation-name: exit;
+  animation-duration: 150ms;
+  --tw-exit-opacity: initial;
+  --tw-exit-scale: initial;
+  --tw-exit-rotate: initial;
+  --tw-exit-translate-x: initial;
+  --tw-exit-translate-y: initial;
+}
+
+  .data-\[swipe\=end\]\:animate-out[data-swipe=end] {
+  animation-name: exit;
+  animation-duration: 150ms;
+  --tw-exit-opacity: initial;
+  --tw-exit-scale: initial;
+  --tw-exit-rotate: initial;
+  --tw-exit-translate-x: initial;
+  --tw-exit-translate-y: initial;
+}
+
+  .data-\[motion\^\=from-\]\:fade-in[data-motion^=from-] {
+  --tw-enter-opacity: 0;
+}
+
+  .data-\[motion\^\=to-\]\:fade-out[data-motion^=to-] {
+  --tw-exit-opacity: 0;
+}
+
+  .data-\[state\=closed\]\:fade-out-0[data-state=closed] {
+  --tw-exit-opacity: 0;
+}
+
+  .data-\[state\=closed\]\:fade-out-80[data-state=closed] {
+  --tw-exit-opacity: 0.8;
+}
+
+  .data-\[state\=hidden\]\:fade-out[data-state=hidden] {
+  --tw-exit-opacity: 0;
+}
+
+  .data-\[state\=open\]\:fade-in-0[data-state=open] {
+  --tw-enter-opacity: 0;
+}
+
+  .data-\[state\=visible\]\:fade-in[data-state=visible] {
+  --tw-enter-opacity: 0;
+}
+
+  .data-\[state\=closed\]\:zoom-out-95[data-state=closed] {
+  --tw-exit-scale: .95;
+}
+
+  .data-\[state\=open\]\:zoom-in-90[data-state=open] {
+  --tw-enter-scale: .9;
+}
+
+  .data-\[state\=open\]\:zoom-in-95[data-state=open] {
+  --tw-enter-scale: .95;
+}
+
+  .data-\[motion\=from-end\]\:slide-in-from-right-52[data-motion=from-end] {
+  --tw-enter-translate-x: 13rem;
+}
+
+  .data-\[motion\=from-start\]\:slide-in-from-left-52[data-motion=from-start] {
+  --tw-enter-translate-x: -13rem;
+}
+
+  .data-\[motion\=to-end\]\:slide-out-to-right-52[data-motion=to-end] {
+  --tw-exit-translate-x: 13rem;
+}
+
+  .data-\[motion\=to-start\]\:slide-out-to-left-52[data-motion=to-start] {
+  --tw-exit-translate-x: -13rem;
+}
+
+  .data-\[side\=bottom\]\:slide-in-from-top-2[data-side=bottom] {
+  --tw-enter-translate-y: -0.5rem;
+}
+
+  .data-\[side\=left\]\:slide-in-from-right-2[data-side=left] {
+  --tw-enter-translate-x: 0.5rem;
+}
+
+  .data-\[side\=right\]\:slide-in-from-left-2[data-side=right] {
+  --tw-enter-translate-x: -0.5rem;
+}
+
+  .data-\[side\=top\]\:slide-in-from-bottom-2[data-side=top] {
+  --tw-enter-translate-y: 0.5rem;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-bottom[data-state=closed] {
+  --tw-exit-translate-y: 100%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-left[data-state=closed] {
+  --tw-exit-translate-x: -100%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-left-1\/2[data-state=closed] {
+  --tw-exit-translate-x: -50%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-right[data-state=closed] {
+  --tw-exit-translate-x: 100%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-right-full[data-state=closed] {
+  --tw-exit-translate-x: 100%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-top[data-state=closed] {
+  --tw-exit-translate-y: -100%;
+}
+
+  .data-\[state\=closed\]\:slide-out-to-top-\[48\%\][data-state=closed] {
+  --tw-exit-translate-y: -48%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-bottom[data-state=open] {
+  --tw-enter-translate-y: 100%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-left[data-state=open] {
+  --tw-enter-translate-x: -100%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-left-1\/2[data-state=open] {
+  --tw-enter-translate-x: -50%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-right[data-state=open] {
+  --tw-enter-translate-x: 100%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-top[data-state=open] {
+  --tw-enter-translate-y: -100%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-top-\[48\%\][data-state=open] {
+  --tw-enter-translate-y: -48%;
+}
+
+  .data-\[state\=open\]\:slide-in-from-top-full[data-state=open] {
+  --tw-enter-translate-y: -100%;
+}
+
+  .data-\[state\=closed\]\:duration-300[data-state=closed] {
+  animation-duration: 300ms;
+}
+
+  .data-\[state\=open\]\:duration-500[data-state=open] {
+  animation-duration: 500ms;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:after\:left-0[data-panel-group-direction=vertical]::after {
+  content: var(--tw-content);
+  left: 0px;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:after\:h-1[data-panel-group-direction=vertical]::after {
+  content: var(--tw-content);
+  height: 0.25rem;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:after\:w-full[data-panel-group-direction=vertical]::after {
+  content: var(--tw-content);
+  width: 100%;
+}
+
+  .data-\[panel-group-direction\=vertical\]\:after\:-translate-y-1\/2[data-panel-group-direction=vertical]::after {
+  content: var(--tw-content);
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .data-\[panel-group-direction\=vertical\]\:after\:translate-x-0[data-panel-group-direction=vertical]::after {
+  content: var(--tw-content);
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .group[data-state=open] .group-data-\[state\=open\]\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  :is(.dark .dark\:border-destructive) {
+  border-color: hsl(var(--destructive));
+}
+
+  :is(.dark .dark\:border-slate-700) {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity));
+}
+
+  :is(.dark .dark\:bg-slate-800) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity));
+}
+
+  :is(.dark .dark\:text-slate-400) {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity));
+}
+
+  @media (min-width: 640px) {
+
+  .sm\:bottom-0 {
+    bottom: 0px;
+  }
+
+  .sm\:right-0 {
+    right: 0px;
+  }
+
+  .sm\:top-auto {
+    top: auto;
+  }
+
+  .sm\:mt-0 {
+    margin-top: 0px;
+  }
+
+  .sm\:max-w-\[425px\] {
+    max-width: 425px;
+  }
+
+  .sm\:max-w-sm {
+    max-width: 24rem;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:flex-row {
+    flex-direction: row;
+  }
+
+  .sm\:flex-col {
+    flex-direction: column;
+  }
+
+  .sm\:justify-end {
+    justify-content: flex-end;
+  }
+
+  .sm\:space-x-2 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+    margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+  }
+
+  .sm\:space-x-4 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(1rem * var(--tw-space-x-reverse));
+    margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+  }
+
+  .sm\:space-y-0 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(0px * var(--tw-space-y-reverse));
+  }
+
+  .sm\:rounded-lg {
+    border-radius: var(--radius);
+  }
+
+  .sm\:text-left {
+    text-align: left;
+  }
+
+  .data-\[state\=open\]\:sm\:slide-in-from-bottom-full[data-state=open] {
+    --tw-enter-translate-y: 100%;
+  }
+}
+
+  @media (min-width: 768px) {
+
+  .md\:absolute {
+    position: absolute;
+  }
+
+  .md\:mb-16 {
+    margin-bottom: 4rem;
+  }
+
+  .md\:inline {
+    display: inline;
+  }
+
+  .md\:w-\[400px\] {
+    width: 400px;
+  }
+
+  .md\:w-\[500px\] {
+    width: 500px;
+  }
+
+  .md\:w-\[var\(--radix-navigation-menu-viewport-width\)\] {
+    width: var(--radix-navigation-menu-viewport-width);
+  }
+
+  .md\:w-auto {
+    width: auto;
+  }
+
+  .md\:max-w-\[420px\] {
+    max-width: 420px;
+  }
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
+  .md\:gap-8 {
+    gap: 2rem;
+  }
+
+  .md\:p-8 {
+    padding: 2rem;
+  }
+
+  .md\:px-10 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .md\:py-14 {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .md\:py-16 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .md\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  .md\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .md\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
+
+  @media (min-width: 1024px) {
+
+  .lg\:w-\[500px\] {
+    width: 500px;
+  }
+
+  .lg\:w-\[600px\] {
+    width: 600px;
+  }
+
+  .lg\:grid-cols-\[\.75fr_1fr\] {
+    grid-template-columns: .75fr 1fr;
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .lg\:px-16 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .lg\:text-5xl {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}
+
+  .\[\&\+div\]\:text-xs+div {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+  .\[\&\:has\(\>\.day-range-end\)\]\:rounded-r-md:has(>.day-range-end) {
+  border-top-right-radius: calc(var(--radius) - 2px);
+  border-bottom-right-radius: calc(var(--radius) - 2px);
+}
+
+  .\[\&\:has\(\>\.day-range-start\)\]\:rounded-l-md:has(>.day-range-start) {
+  border-top-left-radius: calc(var(--radius) - 2px);
+  border-bottom-left-radius: calc(var(--radius) - 2px);
+}
+
+  .\[\&\:has\(\[aria-selected\]\)\]\:rounded-md:has([aria-selected]) {
+  border-radius: calc(var(--radius) - 2px);
+}
+
+  .\[\&\:has\(\[aria-selected\]\)\]\:bg-accent:has([aria-selected]) {
+  background-color: hsl(var(--accent));
+}
+
+  .first\:\[\&\:has\(\[aria-selected\]\)\]\:rounded-l-md:has([aria-selected]):first-child {
+  border-top-left-radius: calc(var(--radius) - 2px);
+  border-bottom-left-radius: calc(var(--radius) - 2px);
+}
+
+  .last\:\[\&\:has\(\[aria-selected\]\)\]\:rounded-r-md:has([aria-selected]):last-child {
+  border-top-right-radius: calc(var(--radius) - 2px);
+  border-bottom-right-radius: calc(var(--radius) - 2px);
+}
+
+  .\[\&\:has\(\[aria-selected\]\.day-outside\)\]\:bg-accent\/50:has([aria-selected].day-outside) {
+  background-color: hsl(var(--accent) / 0.5);
+}
+
+  .\[\&\:has\(\[aria-selected\]\.day-range-end\)\]\:rounded-r-md:has([aria-selected].day-range-end) {
+  border-top-right-radius: calc(var(--radius) - 2px);
+  border-bottom-right-radius: calc(var(--radius) - 2px);
+}
+
+  .\[\&\:has\(\[role\=checkbox\]\)\]\:pr-0:has([role=checkbox]) {
+  padding-right: 0px;
+}
+
+  .\[\&\>\[role\=checkbox\]\]\:translate-y-\[2px\]>[role=checkbox] {
+  --tw-translate-y: 2px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .\[\&\>span\]\:line-clamp-1>span {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+  .\[\&\>svg\+div\]\:translate-y-\[-3px\]>svg+div {
+  --tw-translate-y: -3px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .\[\&\>svg\]\:absolute>svg {
+  position: absolute;
+}
+
+  .\[\&\>svg\]\:left-4>svg {
+  left: 1rem;
+}
+
+  .\[\&\>svg\]\:top-4>svg {
+  top: 1rem;
+}
+
+  .\[\&\>svg\]\:text-destructive>svg {
+  color: hsl(var(--destructive));
+}
+
+  .\[\&\>svg\]\:text-foreground>svg {
+  color: hsl(var(--foreground));
+}
+
+  .\[\&\>svg\~\*\]\:pl-7>svg~* {
+  padding-left: 1.75rem;
+}
+
+  .\[\&\>tr\]\:last\:border-b-0:last-child>tr {
+  border-bottom-width: 0px;
+}
+
+  .\[\&\[data-panel-group-direction\=vertical\]\>div\]\:rotate-90[data-panel-group-direction=vertical]>div {
+  --tw-rotate: 90deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .\[\&\[data-state\=open\]\>svg\]\:rotate-180[data-state=open]>svg {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+  .\[\&_\[cmdk-group-heading\]\]\:px-2 [cmdk-group-heading] {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+  .\[\&_\[cmdk-group-heading\]\]\:py-1\.5 [cmdk-group-heading] {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+
+  .\[\&_\[cmdk-group-heading\]\]\:text-xs [cmdk-group-heading] {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+  .\[\&_\[cmdk-group-heading\]\]\:font-medium [cmdk-group-heading] {
+  font-weight: 500;
+}
+
+  .\[\&_\[cmdk-group-heading\]\]\:text-muted-foreground [cmdk-group-heading] {
+  color: hsl(var(--muted-foreground));
+}
+
+  .\[\&_\[cmdk-group\]\:not\(\[hidden\]\)_\~\[cmdk-group\]\]\:pt-0 [cmdk-group]:not([hidden]) ~[cmdk-group] {
+  padding-top: 0px;
+}
+
+  .\[\&_\[cmdk-group\]\]\:px-2 [cmdk-group] {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+  .\[\&_\[cmdk-input-wrapper\]_svg\]\:h-5 [cmdk-input-wrapper] svg {
+  height: 1.25rem;
+}
+
+  .\[\&_\[cmdk-input-wrapper\]_svg\]\:w-5 [cmdk-input-wrapper] svg {
+  width: 1.25rem;
+}
+
+  .\[\&_\[cmdk-input\]\]\:h-12 [cmdk-input] {
+  height: 3rem;
+}
+
+  .\[\&_\[cmdk-item\]\]\:px-2 [cmdk-item] {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+  .\[\&_\[cmdk-item\]\]\:py-3 [cmdk-item] {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+  .\[\&_\[cmdk-item\]_svg\]\:h-5 [cmdk-item] svg {
+  height: 1.25rem;
+}
+
+  .\[\&_\[cmdk-item\]_svg\]\:w-5 [cmdk-item] svg {
+  width: 1.25rem;
+}
+
+  .\[\&_p\]\:leading-relaxed p {
+  line-height: 1.625;
+}
+
+  .\[\&_tr\:last-child\]\:border-0 tr:last-child {
+  border-width: 0px;
+}
+
+  .\[\&_tr\]\:border-b tr {
+  border-bottom-width: 1px;
+}</style><style>
+    body {
+      touch-action: pan-x pan-y !important;
+      -ms-content-zooming: none !important;
+    }
+  </style><style>
+      * {
+        -ms-overflow-style: none; /* Internet Explorer 10+ */
+        scrollbar-width: none; /* Firefox */
+      }
+      
+      *::-webkit-scrollbar {
+        display: none; /* Safari and Chrome */
+      }
+    </style><style>
+      * {
+        -ms-overflow-style: none; /* Internet Explorer 10+ */
+        scrollbar-width: none; /* Firefox */
+      }
+      
+      *::-webkit-scrollbar {
+        display: none; /* Safari and Chrome */
+      }
+    </style></head>
+  <body>
+    <div id="root"><div class="min-h-screen bg-portfolio-bg font-inter" data-tempoelementid="tempo-57a44637-892f-4e94-afee-d2ebeb750f22" data-tempo-hot-reload-ts="1766168466786" style="scroll-behavior: smooth;"><div role="region" aria-label="Notifications (F8)" tabindex="-1" style="pointer-events: none;"><ol tabindex="-1" class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]" data-tempoelementid="tempo-d74005d0-375b-4b94-bae4-d6ae81c10855" data-tempo-hot-reload-ts="1766168272418"></ol></div><header class="bg-gradient-to-r from-portfolio-dark to-portfolio-dark-light py-10 md:py-14" data-tempoelementid="tempo-a1e63e17-3a2a-42ce-9006-3b61b9e555e3" data-tempo-hot-reload-ts="1766168466786"><div class="max-w-[900px] mx-auto px-6 md:px-10 lg:px-16 text-center" data-tempoelementid="tempo-8668f1f4-3e9a-4466-aee2-4c2687b8a1eb" data-tempo-hot-reload-ts="1766168466786"><h1 class="text-3xl md:text-4xl lg:text-5xl font-outfit font-extrabold text-white uppercase tracking-[0.1em]" data-tempoelementid="tempo-fa7ff264-299b-47d6-aaf2-069adac349c4" data-tempo-hot-reload-ts="1766168466786">Ravi Verma</h1></div></header><div class="bg-white border-b border-gray-200 py-4" data-tempoelementid="tempo-4c9e7bde-3e64-4d2b-b099-74f6d2cfa0f5" data-tempo-hot-reload-ts="1766168466786"><div class="max-w-[900px] mx-auto px-6 md:px-10 lg:px-16" data-tempoelementid="tempo-d7f619b2-5b27-450e-9798-0e31a0cb20a4" data-tempo-hot-reload-ts="1766168466786"><div class="flex flex-wrap items-center justify-center gap-4 md:gap-8" data-tempoelementid="tempo-3d13c599-eb5c-4b1d-8229-2cc30b2c364b" data-tempo-hot-reload-ts="1766168466786"><div class="flex items-center gap-1" data-tempoelementid="tempo-19df156b-492f-49bc-ba63-1917314acf86" data-tempo-hot-reload-ts="1766168466786"><a href="tel:9650558775" rel="noopener noreferrer" data-tempoelementid="tempo-3f35097f-997a-4c28-a638-3070253c3d35" data-tempo-hot-reload-ts="1766168466786"><div class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200 cursor-pointer" data-tempoelementid="tempo-6debcd75-9f62-4ad3-a121-36ac209259b5" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-4 h-4" data-tempoelementid="tempo-779031e8-8397-4bba-b5c0-fbe168a9246b" data-tempo-hot-reload-ts="1766168466786"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><span class="text-sm font-inter" data-tempoelementid="tempo-01faf28e-76e3-4f59-a704-43a095801147" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium text-portfolio-muted" data-tempoelementid="tempo-b34b2aaf-a601-423a-8f5a-22d761c1d2c2" data-tempo-hot-reload-ts="1766168466786">Mobile:</span> <span class="hover:underline" data-tempoelementid="tempo-57923523-c06d-4403-b31b-3a230280e852" data-tempo-hot-reload-ts="1766168466786">9650558775</span></span></div></a><button class="ml-1 p-1 hover:bg-gray-100 rounded transition-colors" aria-label="Copy phone number" data-tempoelementid="tempo-b96c496a-4bab-4c7b-8289-d80addb44db2" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy w-3 h-3 text-portfolio-muted" data-tempoelementid="tempo-c1542cb4-7aec-4fb3-a89f-7d52bb5a4252" data-tempo-hot-reload-ts="1766168466786"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg></button></div><span class="hidden md:inline text-gray-300" data-tempoelementid="tempo-20bf24d9-0a89-4f48-8356-17bbb290201a" data-tempo-hot-reload-ts="1766168466786">|</span><div class="flex items-center gap-1" data-tempoelementid="tempo-c1c9314f-613e-4ad3-b074-0f48334d1cef" data-tempo-hot-reload-ts="1766168466786"><a href="mailto:raviverma@example.com" rel="noopener noreferrer" data-tempoelementid="tempo-3f35097f-997a-4c28-a638-3070253c3d35" data-tempo-hot-reload-ts="1766168466786"><div class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200 cursor-pointer" data-tempoelementid="tempo-6debcd75-9f62-4ad3-a121-36ac209259b5" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4" data-tempoelementid="tempo-779031e8-8397-4bba-b5c0-fbe168a9246b" data-tempo-hot-reload-ts="1766168466786"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span class="text-sm font-inter" data-tempoelementid="tempo-01faf28e-76e3-4f59-a704-43a095801147" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium text-portfolio-muted" data-tempoelementid="tempo-b34b2aaf-a601-423a-8f5a-22d761c1d2c2" data-tempo-hot-reload-ts="1766168466786">Email:</span> <span class="hover:underline" data-tempoelementid="tempo-57923523-c06d-4403-b31b-3a230280e852" data-tempo-hot-reload-ts="1766168466786">raviverma@example.com</span></span></div></a><button class="ml-1 p-1 hover:bg-gray-100 rounded transition-colors" aria-label="Copy email" data-tempoelementid="tempo-a122887e-9334-4ada-b74e-bb96b8134b16" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy w-3 h-3 text-portfolio-muted" data-tempoelementid="tempo-38c0b5ad-16fa-469a-a59d-eecebc089377" data-tempo-hot-reload-ts="1766168466786"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg></button></div><span class="hidden md:inline text-gray-300" data-tempoelementid="tempo-c40b05ac-a401-4700-8794-6600b6388e90" data-tempo-hot-reload-ts="1766168466786">|</span><a href="https://linkedin.com/in/raviverma" target="_blank" rel="noopener noreferrer" data-tempoelementid="tempo-3f35097f-997a-4c28-a638-3070253c3d35" data-tempo-hot-reload-ts="1766168466786"><div class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200 cursor-pointer" data-tempoelementid="tempo-6debcd75-9f62-4ad3-a121-36ac209259b5" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin w-4 h-4" data-tempoelementid="tempo-779031e8-8397-4bba-b5c0-fbe168a9246b" data-tempo-hot-reload-ts="1766168466786"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg><span class="text-sm font-inter" data-tempoelementid="tempo-01faf28e-76e3-4f59-a704-43a095801147" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium text-portfolio-muted" data-tempoelementid="tempo-b34b2aaf-a601-423a-8f5a-22d761c1d2c2" data-tempo-hot-reload-ts="1766168466786">LinkedIn:</span> <span class="hover:underline" data-tempoelementid="tempo-57923523-c06d-4403-b31b-3a230280e852" data-tempo-hot-reload-ts="1766168466786">raviverma</span></span></div></a></div></div></div><main class="max-w-[900px] mx-auto px-6 md:px-10 lg:px-16 py-10 md:py-16" data-tempoelementid="tempo-9bd45373-fe8c-471a-acf5-6560c9b3a5d2" data-tempo-hot-reload-ts="1766168466786"><section class="mb-12 md:mb-16" data-tempoelementid="tempo-d8ac8bd9-d350-4988-aa73-c299bb4cd8d2" data-tempo-hot-reload-ts="1766168466786"><p class="text-base md:text-lg font-inter text-portfolio-text leading-relaxed italic" data-tempoelementid="tempo-425a3ee8-f5d8-446d-886b-14a47ae8c132" data-tempo-hot-reload-ts="1766168466786">Targeting entry-level Software Engineer roles, leveraging strong programming fundamentals, problem-solving skills, and a passion for building scalable software solutions.</p></section><section id="profile" class="mb-12 md:mb-16" data-tempoelementid="tempo-3abf875e-5d04-49bd-9342-ff36e6cc21c3" data-tempo-hot-reload-ts="1766168466786"><div class="mb-6" data-tempoelementid="tempo-69cffef3-f5cf-4cae-87ad-340d726d3286" data-tempo-hot-reload-ts="1766168466786"><h2 class="text-lg font-outfit font-bold uppercase tracking-wide text-portfolio-dark mb-2" data-tempoelementid="tempo-f88907f6-b600-44b0-a203-0688798813af" data-tempo-hot-reload-ts="1766168466786">Profile Summary</h2><div class="h-0.5 bg-portfolio-accent w-full" data-tempoelementid="tempo-6483b3df-c279-4b1c-adc2-68d1294d9d15" data-tempo-hot-reload-ts="1766168466786"></div></div><p class="text-sm md:text-base font-inter text-portfolio-text leading-relaxed" data-tempoelementid="tempo-433d48e7-2220-4d3f-9485-65417919f57a" data-tempo-hot-reload-ts="1766168466786">Motivated Software Engineer with a strong foundation in programming, data structures, and software development principles. Skilled in developing and testing applications using modern technologies. Eager to learn, contribute to real-world projects, and build scalable, efficient software solutions in a collaborative environment.</p></section><section id="skills" class="mb-12 md:mb-16" data-tempoelementid="tempo-dcda2018-c177-4e1d-9e6e-45ce527e139d" data-tempo-hot-reload-ts="1766168466786"><div class="mb-6" data-tempoelementid="tempo-69cffef3-f5cf-4cae-87ad-340d726d3286" data-tempo-hot-reload-ts="1766168466786"><h2 class="text-lg font-outfit font-bold uppercase tracking-wide text-portfolio-dark mb-2" data-tempoelementid="tempo-f88907f6-b600-44b0-a203-0688798813af" data-tempo-hot-reload-ts="1766168466786">Technical Skills</h2><div class="h-0.5 bg-portfolio-accent w-full" data-tempoelementid="tempo-6483b3df-c279-4b1c-adc2-68d1294d9d15" data-tempo-hot-reload-ts="1766168466786"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3" data-tempoelementid="tempo-9646886f-0799-4afa-8ad3-a42f8e9559e2" data-tempo-hot-reload-ts="1766168466786"><div class="flex items-start gap-2" data-tempoelementid="tempo-4451c519-8f7e-4417-a647-102fe5e1fd9d" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-e9b115c5-4e91-49ad-8d4e-5f68fe517d14" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-8caedcd8-2975-49c3-9179-83c49d9a150a" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-71d144f1-449a-4bd7-8cbf-1c7b79be96b6" data-tempo-hot-reload-ts="1766168466786">Programming Languages:</span> Java, Python, JavaScript</p></div><div class="flex items-start gap-2" data-tempoelementid="tempo-0802eb78-9df1-4662-ad92-fe9f8d011e22" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-808b4d76-0466-43ec-9ec4-a17a4b8b4a0b" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-1f800e06-9ea3-4633-a503-de34d4a9724c" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-d494bef7-4be8-4bde-b266-6f4a96bfbe85" data-tempo-hot-reload-ts="1766168466786">Web Technologies:</span> HTML5, CSS3, JavaScript</p></div><div class="flex items-start gap-2" data-tempoelementid="tempo-40a13592-9f03-4dcb-a78a-37c5989e60d2" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-6cdd5979-2866-487e-ba30-d144ab933db9" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-8496665e-557e-48bc-818f-bd12d4f97f35" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-560a9211-5512-4d6d-b2cc-26a5852f8270" data-tempo-hot-reload-ts="1766168466786">Backend Technologies:</span> Spring Boot (Basic), REST APIs</p></div><div class="flex items-start gap-2" data-tempoelementid="tempo-3941e8ff-238f-4fe2-bec0-2ff6c37a1e57" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-51e934a3-8d58-48a2-82c4-0efda8bf3279" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-0db9f1b4-5e21-4b13-8778-f12b4733a70e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-25eb251c-2809-4c38-ab08-4fd41a95ad39" data-tempo-hot-reload-ts="1766168466786">Database:</span> MySQL, SQL</p></div><div class="flex items-start gap-2" data-tempoelementid="tempo-84d76cd9-c231-4052-9310-2f90887b540e" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-b258be86-2e43-47ca-bf24-a741232434b3" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-2f5315d8-0dd3-4969-ad1d-657c6e384c4a" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-cc41b7aa-25c3-4f3b-bd06-10c060df6e7a" data-tempo-hot-reload-ts="1766168466786">Tools &amp; IDEs:</span> VS Code, IntelliJ IDEA</p></div><div class="flex items-start gap-2" data-tempoelementid="tempo-0b8cab0d-d2f6-440c-a5f7-14766d11fe8c" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent" data-tempoelementid="tempo-5787be6d-b5aa-4d0c-a774-6d0fa784555b" data-tempo-hot-reload-ts="1766168466786">•</span><p class="text-sm font-inter text-portfolio-text" data-tempoelementid="tempo-b71ca991-6d61-443b-ba29-0608f6219788" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-adf12a10-5285-4367-80bb-3e2c8d393544" data-tempo-hot-reload-ts="1766168466786">Core Concepts:</span> OOPs, Data Structures, Algorithms (Basic), SDLC</p></div></div></section><section id="competencies" class="mb-12 md:mb-16" data-tempoelementid="tempo-b06cbc21-94df-401f-ab50-6f3a5d5d0599" data-tempo-hot-reload-ts="1766168466786"><div class="mb-6" data-tempoelementid="tempo-69cffef3-f5cf-4cae-87ad-340d726d3286" data-tempo-hot-reload-ts="1766168466786"><h2 class="text-lg font-outfit font-bold uppercase tracking-wide text-portfolio-dark mb-2" data-tempoelementid="tempo-f88907f6-b600-44b0-a203-0688798813af" data-tempo-hot-reload-ts="1766168466786">Core Competencies</h2><div class="h-0.5 bg-portfolio-accent w-full" data-tempoelementid="tempo-6483b3df-c279-4b1c-adc2-68d1294d9d15" data-tempo-hot-reload-ts="1766168466786"></div></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2" data-tempoelementid="tempo-b002d8d0-013f-4860-a0dd-721b76c2db1f" data-tempo-hot-reload-ts="1766168466786"><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Problem Solving &amp; Logical Thinking</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Object-Oriented Programming (OOP)</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Data Structures &amp; Algorithms (Basic)</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Web Application Development</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Database Design &amp; SQL Queries</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">API Integration (REST APIs)</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Debugging &amp; Troubleshooting</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Team Collaboration &amp; Communication</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Client Communication</div><div class="text-sm font-inter text-portfolio-text py-2 px-3 bg-gray-50 border border-gray-100" data-tempoelementid="tempo-7a67da48-f7d1-4678-bc12-ac8e2130cece" data-tempo-hot-reload-ts="1766168466786">Time Management</div></div></section><section id="projects" class="mb-12 md:mb-16" data-tempoelementid="tempo-0d275520-8716-40ca-b77c-9f47d5d58d95" data-tempo-hot-reload-ts="1766168466786"><div class="mb-6" data-tempoelementid="tempo-69cffef3-f5cf-4cae-87ad-340d726d3286" data-tempo-hot-reload-ts="1766168466786"><h2 class="text-lg font-outfit font-bold uppercase tracking-wide text-portfolio-dark mb-2" data-tempoelementid="tempo-f88907f6-b600-44b0-a203-0688798813af" data-tempo-hot-reload-ts="1766168466786">Projects</h2><div class="h-0.5 bg-portfolio-accent w-full" data-tempoelementid="tempo-6483b3df-c279-4b1c-adc2-68d1294d9d15" data-tempo-hot-reload-ts="1766168466786"></div></div><div class="border border-gray-200 rounded-sm overflow-hidden hover:shadow-md transition-shadow duration-200 mb-6" data-tempoelementid="tempo-e4ba186f-ad01-4822-a675-d2047401b319" data-tempo-hot-reload-ts="1766168466786"><div class="bg-portfolio-dark-light px-4 py-3" data-tempoelementid="tempo-46830c86-e3ad-4d3f-9870-2376a46ef767" data-tempo-hot-reload-ts="1766168466786"><h3 class="text-white font-outfit font-semibold text-base" data-tempoelementid="tempo-2a810502-cacf-4781-88e8-f0d40a82d1ba" data-tempo-hot-reload-ts="1766168466786">Project: Food Order Management System</h3></div><div class="p-4 bg-white" data-tempoelementid="tempo-4b031280-0392-4903-8731-300874ff76d5" data-tempo-hot-reload-ts="1766168466786"><p class="text-sm text-portfolio-text font-inter italic mb-4 leading-relaxed" data-tempoelementid="tempo-188d990b-7f2e-4eba-96c0-bb3cad662222" data-tempo-hot-reload-ts="1766168466786">Developed a Food Order Management System to streamline online food ordering, order tracking, and customer management. The system enables users to browse menus, place orders, and track order status, while allowing admins to manage food items, orders, and customers efficiently.</p><div class="mb-4" data-tempoelementid="tempo-32ba204a-4bca-4103-85a4-dfac11f94125" data-tempo-hot-reload-ts="1766168466786"><h4 class="text-sm font-inter font-semibold text-portfolio-dark mb-2" data-tempoelementid="tempo-8406d9c6-9000-45f6-919a-712bc8b387f0" data-tempo-hot-reload-ts="1766168466786">🔹 Key Points / Features</h4><ul class="space-y-1.5" data-tempoelementid="tempo-016802cf-6e57-4474-8dd1-dc9da054148c" data-tempo-hot-reload-ts="1766168466786"><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Designed a user-friendly interface for customers to browse food menus and place orders easily</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Implemented secure user authentication and role-based access (Admin &amp; User)</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Enabled real-time order placement and order status tracking</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Developed admin dashboard for managing food items, categories, prices, and availability</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Integrated order history and customer details management</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Implemented database operations for storing users, orders, and payment details</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Ensured data validation and error handling for smooth user experience</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Optimized system for fast performance and scalability</span></li></ul></div><div data-tempoelementid="tempo-8dcddd4d-50cf-40bf-b986-c404c8b29f85" data-tempo-hot-reload-ts="1766168466786"><h4 class="text-sm font-inter font-semibold text-portfolio-dark mb-2" data-tempoelementid="tempo-e3ae88dc-813f-4a46-b66b-80f8c9e4e4c6" data-tempo-hot-reload-ts="1766168466786">🔹 Technologies Used</h4><div class="space-y-1" data-tempoelementid="tempo-1d9faa6a-089a-4714-a608-32dd911422c6" data-tempo-hot-reload-ts="1766168466786"><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Frontend:</span> HTML, CSS, JavaScript</p><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Database:</span> MySQL</p><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Tools:</span> Git, GitHub, VS Code</p></div></div></div></div><div class="border border-gray-200 rounded-sm overflow-hidden hover:shadow-md transition-shadow duration-200 mb-6" data-tempoelementid="tempo-e4ba186f-ad01-4822-a675-d2047401b319" data-tempo-hot-reload-ts="1766168466786"><div class="bg-portfolio-dark-light px-4 py-3" data-tempoelementid="tempo-46830c86-e3ad-4d3f-9870-2376a46ef767" data-tempo-hot-reload-ts="1766168466786"><h3 class="text-white font-outfit font-semibold text-base" data-tempoelementid="tempo-2a810502-cacf-4781-88e8-f0d40a82d1ba" data-tempo-hot-reload-ts="1766168466786">Project: Park Link Management System</h3></div><div class="p-4 bg-white" data-tempoelementid="tempo-4b031280-0392-4903-8731-300874ff76d5" data-tempo-hot-reload-ts="1766168466786"><p class="text-sm text-portfolio-text font-inter italic mb-4 leading-relaxed" data-tempoelementid="tempo-188d990b-7f2e-4eba-96c0-bb3cad662222" data-tempo-hot-reload-ts="1766168466786">Park Link is a web-based management system designed to connect users with nearby parks by providing park details, facilities, and booking information. The system simplifies park management by digitizing visitor records and administrative operations.</p><div class="mb-4" data-tempoelementid="tempo-32ba204a-4bca-4103-85a4-dfac11f94125" data-tempo-hot-reload-ts="1766168466786"><h4 class="text-sm font-inter font-semibold text-portfolio-dark mb-2" data-tempoelementid="tempo-8406d9c6-9000-45f6-919a-712bc8b387f0" data-tempo-hot-reload-ts="1766168466786">🔹 Key Points / Features</h4><ul class="space-y-1.5" data-tempoelementid="tempo-016802cf-6e57-4474-8dd1-dc9da054148c" data-tempo-hot-reload-ts="1766168466786"><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Developed a web application to manage park information, visitor details, and bookings</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Enabled users to view park details, facilities, timings, and entry fees</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Implemented user registration and login functionality</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Created admin module to add, update, and manage park records</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Implemented booking and visitor data management system</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Integrated database for storing user, park, and booking information securely</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Applied input validation and error handling for reliable performance</span></li><li class="text-sm text-portfolio-text font-inter flex items-start gap-2" data-tempoelementid="tempo-11494d50-7a6e-4d0f-8dbd-a3909022eb00" data-tempo-hot-reload-ts="1766168466786"><span class="text-portfolio-accent mt-0.5" data-tempoelementid="tempo-25dab1bc-e745-4372-b24c-05fdb105c3e9" data-tempo-hot-reload-ts="1766168466786">›</span><span data-tempoelementid="tempo-b470c34a-4010-4d68-8192-ccc9765f75ed" data-tempo-hot-reload-ts="1766168466786">Designed a user-friendly and responsive interface</span></li></ul></div><div data-tempoelementid="tempo-8dcddd4d-50cf-40bf-b986-c404c8b29f85" data-tempo-hot-reload-ts="1766168466786"><h4 class="text-sm font-inter font-semibold text-portfolio-dark mb-2" data-tempoelementid="tempo-e3ae88dc-813f-4a46-b66b-80f8c9e4e4c6" data-tempo-hot-reload-ts="1766168466786">🔹 Technologies Used</h4><div class="space-y-1" data-tempoelementid="tempo-1d9faa6a-089a-4714-a608-32dd911422c6" data-tempo-hot-reload-ts="1766168466786"><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Frontend:</span> HTML, CSS, JavaScript</p><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Backend:</span> Java / Spring Boot</p><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Database:</span> MySQL</p><p class="text-sm text-portfolio-text font-inter" data-tempoelementid="tempo-9990c7ef-fe33-49f8-9e48-c570ea94a81e" data-tempo-hot-reload-ts="1766168466786"><span class="font-medium" data-tempoelementid="tempo-63441c0e-0d55-41d5-9ca4-8eb6f05a054c" data-tempo-hot-reload-ts="1766168466786">Tools:</span> VS Code, Git, GitHub</p></div></div></div></div></section><section id="contact" class="mb-12 md:mb-16" data-tempoelementid="tempo-24223d6b-43aa-4c06-adc3-fe2b08d3abdb" data-tempo-hot-reload-ts="1766168466786"><div class="mb-6" data-tempoelementid="tempo-69cffef3-f5cf-4cae-87ad-340d726d3286" data-tempo-hot-reload-ts="1766168466786"><h2 class="text-lg font-outfit font-bold uppercase tracking-wide text-portfolio-dark mb-2" data-tempoelementid="tempo-f88907f6-b600-44b0-a203-0688798813af" data-tempo-hot-reload-ts="1766168466786">Contact</h2><div class="h-0.5 bg-portfolio-accent w-full" data-tempoelementid="tempo-6483b3df-c279-4b1c-adc2-68d1294d9d15" data-tempo-hot-reload-ts="1766168466786"></div></div><div class="bg-white border border-gray-200 rounded-sm p-6 md:p-8 text-center" data-tempoelementid="tempo-0910db7e-ec51-4645-9f07-ba20c2f70129" data-tempo-hot-reload-ts="1766168466786"><p class="text-base font-inter text-portfolio-text mb-6" data-tempoelementid="tempo-8067458a-683d-4bee-96fc-3c7548005ba1" data-tempo-hot-reload-ts="1766168466786">Interested in working together? Feel free to reach out!</p><div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 mb-8" data-tempoelementid="tempo-b3dcd71f-f2c7-48b6-89a2-d2eece5a2da6" data-tempo-hot-reload-ts="1766168466786"><a href="mailto:raviverma@example.com" class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200" data-tempoelementid="tempo-def0b67b-f16f-4faa-923c-bfdbc66d7a69" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-5 h-5" data-tempoelementid="tempo-480e7f8e-224a-4c64-b8e7-8c5d9acdf1de" data-tempo-hot-reload-ts="1766168466786"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span class="text-sm font-inter" data-tempoelementid="tempo-2031522d-c9fa-49ea-9669-7dd56fb464aa" data-tempo-hot-reload-ts="1766168466786">raviverma@example.com</span></a><a href="tel:9650558775" class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200" data-tempoelementid="tempo-a9932da0-d63e-4d18-a925-7011494db1e7" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-5 h-5" data-tempoelementid="tempo-e8a7df4e-5c57-47a5-9aee-106adbed8c51" data-tempo-hot-reload-ts="1766168466786"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><span class="text-sm font-inter" data-tempoelementid="tempo-9a95a083-d374-4f9e-8149-61c57b12e1b4" data-tempo-hot-reload-ts="1766168466786">9650558775</span></a><a href="https://linkedin.com/in/raviverma" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-text hover:text-portfolio-accent transition-colors duration-200" data-tempoelementid="tempo-10490457-0120-4073-b561-c648c9e883e5" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin w-5 h-5" data-tempoelementid="tempo-baab05b5-99f8-4496-ad1e-2726e37140f9" data-tempo-hot-reload-ts="1766168466786"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg><span class="text-sm font-inter" data-tempoelementid="tempo-7b69df34-d1b8-4daa-bbc9-77233e2aa065" data-tempo-hot-reload-ts="1766168466786">LinkedIn</span></a></div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 shadow bg-portfolio-accent hover:bg-portfolio-accent/90 text-white font-inter font-medium px-8 py-3 h-auto transition-all duration-200 hover:scale-[1.02] hover:shadow-lg" data-tempoelementid="tempo-387d9c6e-d601-410a-a6e6-c264acb7e39d" data-tempo-hot-reload-ts="1766168272418">Hire Me</button></div></section></main><footer class="bg-portfolio-dark py-6 mt-8" data-tempoelementid="tempo-37b51462-2f1f-4897-900a-6135f5f7b3d9" data-tempo-hot-reload-ts="1766168466786"><div class="max-w-[900px] mx-auto px-6 md:px-10 lg:px-16" data-tempoelementid="tempo-b7033a90-6299-45df-b831-cbf63d97620e" data-tempo-hot-reload-ts="1766168466786"><div class="flex flex-col md:flex-row items-center justify-between gap-4" data-tempoelementid="tempo-75a1087a-fda0-444d-a698-c8888bd30b15" data-tempo-hot-reload-ts="1766168466786"><p class="text-sm text-gray-400 font-inter" data-tempoelementid="tempo-5384e1e2-3a43-4270-b2b9-2b09be80cc50" data-tempo-hot-reload-ts="1766168466786">© 2025 Ravi Verma. All rights reserved.</p><div class="flex items-center gap-4" data-tempoelementid="tempo-12103174-d396-41cc-9189-25adc21344a0" data-tempo-hot-reload-ts="1766168466786"><a href="https://linkedin.com/in/raviverma" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="LinkedIn" data-tempoelementid="tempo-65060c6f-f500-49aa-8de0-0f92022a5e20" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin w-5 h-5" data-tempoelementid="tempo-7bb24a57-7ea1-4219-8808-bd41fa6a421c" data-tempo-hot-reload-ts="1766168466786"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a><a href="https://github.com/raviverma" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="GitHub" data-tempoelementid="tempo-4729c172-ef71-49e2-90b7-cd737ed2c88e" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github w-5 h-5" data-tempoelementid="tempo-9f2e1498-4010-48f5-a178-84604021af0c" data-tempo-hot-reload-ts="1766168466786"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="mailto:raviverma@example.com" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="Email" data-tempoelementid="tempo-45b7f6b9-c9d0-4662-97a5-2c27d79cf604" data-tempo-hot-reload-ts="1766168466786"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-5 h-5" data-tempoelementid="tempo-c94007dd-12a5-49e6-b58b-9033351d0caa" data-tempo-hot-reload-ts="1766168466786"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a></div></div></div></footer></div></div>
+    <script type="module" src="./main.tsx"></script>
+  
+
+</body></html>
